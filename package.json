@@ -17,14 +17,14 @@
   "license": "MIT",
   "type": "commonjs",
   "dependencies": {
-    "@noble/secp256k1": "^3.0.0",
-    "@scure/base": "^2.0.0",
-    "hono": "^4.10.6"
+    "@noble/secp256k1": "^3.3.0",
+    "@scure/base": "^2.5.1",
+    "hono": "^4.13.27"
   },
   "devDependencies": {
     "@cloudflare/workers-types": "^4.20251115.0",
     "typescript": "^5.9.3",
     "vitest": "^3.2.4",
-    "wrangler": "^4.47.0"
+    "wrangler": "^4.176.0"
   }
 }
